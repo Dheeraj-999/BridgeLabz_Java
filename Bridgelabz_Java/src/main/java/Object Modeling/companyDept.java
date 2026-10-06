@@ -45,7 +45,6 @@ class Department {
 
         for (Employee employee : employees) {
             employee.displayEmpDetails();
-            ;
         }
     }
 

@@ -44,12 +44,13 @@ class Book {
     }
 
     void displayBook() {
+
         System.out.println("title: " + title + "by" + author);
     }
 
 }
 
-public class Main {
+public class Library {
     public static void main(String[] args) {
 
         Book book1 = new Book("Atomic habits", "James");

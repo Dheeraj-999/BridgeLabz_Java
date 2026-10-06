@@ -1,10 +1,4 @@
-// Problem 1: Library and Books (Aggregation)
-//
-// Create a Library class that contains multiple Book objects.
-// The relationship between Library and Book is aggregation.
-//
-// A Library can have many Books,
-// but a Book can exist independently without a Library.
+// Problem 2: Bank Account (Association)
 //
 
 import java.util.Scanner;
@@ -52,17 +46,13 @@ class Bank {
         this.name = name;
     }
 
-    void openAccount(Customer customer,
-            int accountNumber,
-            double balance) {
+    void openAccount(Customer customer, int accountNumber, double balance) {
 
         Account account = new Account(accountNumber, balance, this);
 
         customer.accounts.add(account);
 
-        System.out.println(
-                "Account " + accountNumber +
-                        " opened in " + name);
+        System.out.println("Account " + accountNumber + " opened in " + name);
     }
 }
 
