@@ -2,6 +2,102 @@ Bridgelabz
 
 ## Daily Task Update
 
+## 23 November 2026
+
+### What I Did Today
+
+- Learned about Functional Components and Class Components in React.
+- Explored React Hooks and their usage.
+
+### What I Will Do
+
+- Continue learning the Frontend Development concepts.
+
+---
+
+## 20 November 2026
+
+### What I Did Today
+
+- Completed HTML and CSS.
+- Started learning JavaScript.
+- Completed the assigned projects.
+
+### What I Will Do
+
+- Complete DOM concepts and the remaining topics in JavaScript.
+
+---
+
+## 16 November 2026
+
+### What I Did Today
+
+- Completed the Address Book and Payroll projects.
+- Started learning HTML, CSS, and JavaScript.
+
+### What I Will Do
+
+- Complete the remaining two projects.
+- Prepare for the upcoming review.
+
+---
+
+## 14 November 2026
+
+### What I Did Today
+
+- Worked on the Hospital Management System.
+- Worked on other assigned projects.
+
+### What I Will Do
+
+- Complete the pending projects.
+- Start learning Frontend Development.
+
+---
+
+## 13 November 2026
+
+### What I Did Today
+
+- Learned Spring Security and JWT.
+- Worked on project-related tasks.
+- Successfully completed the review.
+
+### What I Will Do
+
+- Work on and complete the pending projects.
+
+---
+
+## 12 November 2026
+
+### What I Did Today
+
+- Learned Spring AOP and Hibernate.
+
+### What I Will Do
+
+- Complete the remaining topics in Spring Security and JWT.
+- Continue working on the pending projects.
+
+---
+
+## 11 November 2026
+
+### What I Did Today
+
+- Learned Spring AOP.
+- Worked on DTO (Data Transfer Object) concepts.
+
+### What I Will Do
+
+- Complete Spring Security.
+- Complete all the pending projects.
+
+---
+
 ## Date: 9 October 2026
 
 ### What I Have Done
