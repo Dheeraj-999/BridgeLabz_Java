@@ -7,7 +7,7 @@ count by City or State
 state
 
 UC 10 - Use Java Streams
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 
 */
@@ -19,7 +19,7 @@ public class UC10Main {
         AddressBook book = new AddressBook("Friends");
 
         book.addContact(new Contact(
-                "Utkarsh", "Jain", "Address 1",
+                "Dheeraj", "Buchha", "Address 1",
                 "Chennai", "Tamil Nadu", "600001",
                 "9876543210", "u@example.com"));
 

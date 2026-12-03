@@ -5,7 +5,7 @@ Problem:
 Read data from multiple files and process their contents.
 Use BufferedReader and try-with-resources to close resources properly.
 
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 21/10/2026
 */
 

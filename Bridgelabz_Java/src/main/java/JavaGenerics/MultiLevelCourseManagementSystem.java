@@ -1,7 +1,7 @@
 /*
 Multi-Level University Course Management System
 Concepts: Generic Classes, Wildcards, Bounded Type Parameters
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 package main.java.JavaGenerics;

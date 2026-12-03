@@ -1,7 +1,7 @@
 
 /*
 Email Validation
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 18/10/2026
 */
 

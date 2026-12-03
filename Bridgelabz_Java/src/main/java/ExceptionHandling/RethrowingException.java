@@ -9,7 +9,7 @@ calls performDivision and rethrows the ArithmeticException with additional
 context.
 3. In the main method, handle the rethrown exception and provide a meaningful error
 message to the user.
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 19/10/2026
 */
 package main.java.ExceptionHandling;

@@ -10,7 +10,7 @@ Expected Behavior:
 If valid, print "Withdrawal successful, new balance: X".
 If balance is insufficient, throw and handle "Insufficient balance!".
 If the amount is negative, throw and handle "Invalid amount!".
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 19/10/2026
 */
 package main.java.ExceptionHandling;

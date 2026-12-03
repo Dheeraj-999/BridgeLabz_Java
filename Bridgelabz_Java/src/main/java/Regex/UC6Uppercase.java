@@ -7,7 +7,7 @@ Password Rules - Rule1 – minimum 8
 Characters
 Rule2 – Should have at least 1
 Uppercase letter
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 import java.util.regex.Pattern;

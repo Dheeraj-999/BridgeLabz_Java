@@ -3,7 +3,7 @@ package main.java.Lambda;
 /*
 Last name starts with Cap and has
 minimum 3 characters
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 @FunctionalInterface
@@ -17,7 +17,7 @@ public class UC2LastName {
                 name -> name != null &&
                         name.matches("^[A-Z][a-zA-Z]{2,}$"); //
 
-        System.out.println(lastName.validate("Jain"));
+        System.out.println(lastName.validate("Buchha"));
         System.out.println(lastName.validate("ja"));
     }
 }

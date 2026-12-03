@@ -2,7 +2,7 @@ package main.java.Lambda;
 /*
 As a User need to follow pre defined Password rules.
 Rule1 – minimum 8 Characters
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 @FunctionalInterface

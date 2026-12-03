@@ -3,7 +3,7 @@ package main.java.Regex;
 /*
 UC 3 - Validate Email ID
 - Email ID: abc.xyz@bl.co.in - 
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 import java.util.regex.Pattern;

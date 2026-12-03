@@ -5,7 +5,7 @@ by City or State - Maintain Dictionary of City and Person as
 well as State and Person
 - Use Collection Library to maintain
 Dictionary
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 import java.util.*;
@@ -16,7 +16,7 @@ public class UC9Main {
         AddressBook book = new AddressBook("Friends");
 
         book.addContact(new Contact(
-                "Utkarsh", "Jain", "Address 1",
+                "Dheeraj", "Buchha", "Address 1",
                 "Chennai", "Tamil Nadu", "600001",
                 "9876543210", "u@example.com"));
 

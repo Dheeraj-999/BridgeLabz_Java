@@ -11,7 +11,7 @@ UC 8
 
 - Use Java Streams
 
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 import java.util.*;
@@ -23,7 +23,7 @@ public class UC8Main {
         AddressBook family = new AddressBook("Family");
 
         friends.addContact(new Contact(
-                "Utkarsh", "Jain", "Address 1",
+                "Dheeraj", "Buchha", "Address 1",
                 "Chennai", "Tamil Nadu", "600001",
                 "9876543210", "u@example.com"));
 

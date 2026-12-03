@@ -7,7 +7,7 @@ Hints:
 Create an abstract class WarehouseItem that all items extend (Electronics, Groceries, Furniture).
 Implement a generic class Storage<T extends WarehouseItem> to store items safely.
 Implement a wildcard method to display all items in storage regardless of their type (List<? extends WarehouseItem>).
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 

@@ -6,7 +6,7 @@ import java.util.Scanner;
 UC 1 - Validate First Name
 User First Name Starts With Cap and 
 has minimum 3 characters
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 

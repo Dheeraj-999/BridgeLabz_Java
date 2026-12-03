@@ -2,7 +2,7 @@ package main.java.Lambda;
 /*
 User Registration System - UC13
 Use Functional Interface and Lambda Expression
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 @FunctionalInterface
@@ -35,10 +35,10 @@ public class UC13UserRegistration {
                         pass.replaceAll("[a-zA-Z0-9]", "").length() == 1;
 
         System.out.println("First Name: " +
-                firstName.validate("Utakarsh"));
+                firstName.validate("Dheeraj"));
 
         System.out.println("Last Name: " +
-                lastName.validate("Jain"));
+                lastName.validate("Buchha"));
 
         System.out.println("Email: " +
                 email.validate("abc.xyz@bl.co.in"));

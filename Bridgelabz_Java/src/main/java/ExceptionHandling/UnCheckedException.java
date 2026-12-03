@@ -9,7 +9,7 @@ If the user enters valid numbers, print the result of the division.
 If the user enters 0 as the denominator, catch and handle ArithmeticException.
 If the user enters a non-numeric value, catch and handle InputMismatchException.
 
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 19/10/2026
 */
 

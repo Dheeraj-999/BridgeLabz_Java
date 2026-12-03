@@ -10,7 +10,7 @@ checking user existence and throws a UserNotFoundException if the user is not
 found.
 3. In the main method, handle these exceptions appropriately and provide feedback.
 
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 19/10/2026
 */
 

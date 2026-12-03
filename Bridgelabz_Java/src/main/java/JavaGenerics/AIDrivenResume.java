@@ -7,7 +7,7 @@ Hints:
 Create an abstract class JobRole (SoftwareEngineer, DataScientist, ProductManager).
 Implement a generic class Resume<T extends JobRole> to process resumes dynamically.
 Use a wildcard method (List<? extends JobRole>) to handle multiple job roles in the screening pipeline.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date: 15/10/2026
 
 */

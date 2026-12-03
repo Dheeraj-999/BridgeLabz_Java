@@ -8,7 +8,7 @@ main(): Calls method2() and handles the exception.
 Expected Behavior:
 The exception propagates from method1() → method2() → main().
 Catch and handle it in main(), printing "Handled exception in main".
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 19/10/2026
 */
 package main.java.ExceptionHandling;

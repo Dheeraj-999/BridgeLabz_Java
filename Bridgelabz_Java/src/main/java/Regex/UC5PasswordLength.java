@@ -4,7 +4,7 @@ package main.java.Regex;
 UC 5 - Validate Password Length
 As a User need to follow pre-defined
 Password Rules - Rule1 – minimum 8 characters
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 import java.util.regex.Pattern;

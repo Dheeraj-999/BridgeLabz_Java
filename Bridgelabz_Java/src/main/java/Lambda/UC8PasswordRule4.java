@@ -3,7 +3,7 @@ package main.java.Lambda;
 Rule4
 - Should have exactly one
 Special Character - NOTE – All rules must be passed
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 @FunctionalInterface

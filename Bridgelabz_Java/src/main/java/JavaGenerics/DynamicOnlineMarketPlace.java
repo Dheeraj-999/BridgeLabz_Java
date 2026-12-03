@@ -7,7 +7,7 @@ Hints:
 Define a generic class Product<T> where T is restricted to a category (BookCategory, ClothingCategory, etc.).
 Implement a generic method to apply discounts dynamically (<T extends Product> void applyDiscount(T product, double percentage)).
 Ensure type safety while allowing multiple product categories to exist in the same catalog.
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 
 

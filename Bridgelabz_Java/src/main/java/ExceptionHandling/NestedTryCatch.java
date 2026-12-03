@@ -12,7 +12,7 @@ Expected Behavior:
 If valid, print the division result.
 If the index is invalid, catch and display "Invalid array index!".
 If division by zero, catch and display "Cannot divide by zero!".
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 19/10/2026
 */
 package main.java.ExceptionHandling;

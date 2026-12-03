@@ -11,7 +11,7 @@ Expected Behavior:
 If valid, print "Value at index X: Y".
 If the index is out of bounds, display "Invalid index!".
 If the array is null, display "Array is not initialized!".
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 19/10/2026
 */
 

@@ -8,7 +8,7 @@ Propagates the exception using throws and handles it in main().
 Expected Behavior:
 If valid, return and print the calculated interest.
 If invalid, catch and display "Invalid input: Amount and rate must be positive".
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 19/10/2026
 */
 

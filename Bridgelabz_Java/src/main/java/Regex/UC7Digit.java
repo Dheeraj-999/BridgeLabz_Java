@@ -7,7 +7,7 @@ import java.util.Scanner;
 Rule3
 – Should have at least 1
 Number - NOTE – All rules must be passed
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 public class UC7Digit {

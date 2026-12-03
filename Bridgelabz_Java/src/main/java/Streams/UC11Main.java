@@ -9,7 +9,7 @@ Person’s name
 - Override toString method to finally Print Person Entry in
 Concole
 - Use Java Streams
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 
 */
@@ -30,7 +30,7 @@ public class UC11Main {
                 "9876500000", "a@example.com"));
 
         book.addContact(new Contact(
-                "Utkarsh", "Jain", "Address 3",
+                "Dheeraj", "Buchha", "Address 3",
                 "Chennai", "Tamil Nadu", "600001",
                 "9876543210", "u@example.com"));
 

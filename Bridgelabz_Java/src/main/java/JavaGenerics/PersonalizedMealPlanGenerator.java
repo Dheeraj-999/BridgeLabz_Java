@@ -3,7 +3,7 @@
 Personalized Meal Plan Generator
 Concepts: Generic Methods, Type Parameters, Bounded Type Parameters
 
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 

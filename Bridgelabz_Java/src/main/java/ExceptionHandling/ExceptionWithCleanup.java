@@ -3,7 +3,7 @@ Problem Statement 7: Exception Handling with Resource Cleanup
 Problem:
 You need to manage a connection that requires cleanup. Implement a class that demonstrates
 handling exceptions while ensuring proper resource cleanup.
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 19/10/2026
 */
 package main.java.ExceptionHandling;

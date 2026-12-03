@@ -6,7 +6,7 @@ import java.util.Scanner;
 /*
 UC 2 - Validate Last Name
 User Last Name Starts With Cap and has minimum 3 characters
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 public class UC2LastName {

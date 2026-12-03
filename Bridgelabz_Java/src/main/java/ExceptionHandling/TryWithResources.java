@@ -8,7 +8,7 @@ Expected Behavior:
 If the file exists, print its first line.
 If the file does not exist, catch IOException and print "Error reading file".
 
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 19/10/2026
 */
 package main.java.ExceptionHandling;

@@ -3,7 +3,7 @@ package main.java.Streams;
 Ability to sort the entries in
 the address book by City,
 State, or Zip - Write functions to sort person by City, State or Zip - Use Collection Library for Sorting - Use Java Streams
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 import java.util.*;
@@ -13,7 +13,7 @@ public class UC12Main {
         AddressBook book = new AddressBook("Friends");
 
         book.addContact(new Contact(
-                "Utkarsh", "Jain", "Address 1",
+                "Dheeraj", "Buchha", "Address 1",
                 "Chennai", "Tamil Nadu", "600001",
                 "9876543210", "u@example.com"));
 

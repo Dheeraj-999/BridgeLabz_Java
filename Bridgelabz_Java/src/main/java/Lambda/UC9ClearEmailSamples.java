@@ -1,7 +1,7 @@
 package main.java.Lambda;
 /*
 As a User need to add sample emails and test with clear method
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 15/10/2026
 */
 import java.util.ArrayList;

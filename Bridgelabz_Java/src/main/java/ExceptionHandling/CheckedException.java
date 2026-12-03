@@ -5,7 +5,7 @@ Create a Java program that reads a file named "data.txt". If the file does not e
 Expected Behavior:
 If the file exists, print its contents.
 If the file does not exist, catch the IOException and print "File not found".
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 19/10/2026
 */
 
