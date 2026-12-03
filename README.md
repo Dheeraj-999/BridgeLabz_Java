@@ -1,6 +1,6 @@
 Bridgelabz
 
-## Daily Task Update
+## Daily Task Updateq
 
 | Date | What I Have Done | Issue Faced |
 |:---:|---|---|
