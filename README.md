@@ -2,470 +2,68 @@ Bridgelabz
 
 ## Daily Task Update
 
-## 23 November 2026
-
-### What I Did Today
-
-- Learned about Functional Components and Class Components in React.
-- Explored React Hooks and their usage.
-
-### What I Will Do
-
-- Continue learning the Frontend Development concepts.
-
----
-
-## 20 November 2026
-
-### What I Did Today
-
-- Completed HTML and CSS.
-- Started learning JavaScript.
-- Completed the assigned projects.
-
-### What I Will Do
-
-- Complete DOM concepts and the remaining topics in JavaScript.
-
----
-
-## 16 November 2026
-
-### What I Did Today
-
-- Completed the Address Book and Payroll projects.
-- Started learning HTML, CSS, and JavaScript.
-
-### What I Will Do
-
-- Complete the remaining two projects.
-- Prepare for the upcoming review.
-
----
-
-## 14 November 2026
-
-### What I Did Today
-
-- Worked on the Hospital Management System.
-- Worked on other assigned projects.
-
-### What I Will Do
-
-- Complete the pending projects.
-- Start learning Frontend Development.
-
----
-
-## 13 November 2026
-
-### What I Did Today
-
-- Learned Spring Security and JWT.
-- Worked on project-related tasks.
-- Successfully completed the review.
-
-### What I Will Do
-
-- Work on and complete the pending projects.
-
----
-
-## 12 November 2026
-
-### What I Did Today
-
-- Learned Spring AOP and Hibernate.
-
-### What I Will Do
-
-- Complete the remaining topics in Spring Security and JWT.
-- Continue working on the pending projects.
-
----
-
-## 11 November 2026
-
-### What I Did Today
-
-- Learned Spring AOP.
-- Worked on DTO (Data Transfer Object) concepts.
-
-### What I Will Do
-
-- Complete Spring Security.
-- Complete all the pending projects.
-
----
-
-## Date: 9 October 2026
-
-### What I Have Done
-
-- Completed Stack and Queue problems.
-- Solved most of the Sorting and Searching problems.
-
-### What I Will Do
-
-- Complete all pending tasks by today.
-- Submit the completed tasks in GCR.
-
-### Issues Faced
-
-- None
-
----
-
-## Date: 8 October 2026
-
-### What I Have Done
-
-- Completed Linked List problems.
-- Worked on Stack and Queue problems.
-
-### What I Will Do
-
-- Work on pending tasks.
-- Continue practicing Stack and Queue problems.
-
-### Issues Faced
-
-- None
-
----
-
-## Date: 7 October 2026
-
-### What I Have Done
-
-- Learned Linked List concepts.
-- Solved problems related to Linked Lists.
-- Started learning Stack and Queue concepts.
-
-### What I Will Do
-
-- Push the Linked List problems to the repository.
-- Continue solving Stack and Queue problems.
-
-### Issues Faced
-
-- None
-
----
-
-## Date: 6 October 2026
-
-### What I Have Done
-
-- Started learning Linked List concepts.
-- Practiced implementing Linked Lists.
-- Started solving the day's problems.
-
-### What I Will Do
-
-- Complete the remaining Linked List problems.
-- Push the completed problems to the repository.
-
-### Issues Faced
-
-- None
-
----
-
-## Date: 5 Oct 2026
-
-### What I did
-
-- Completed pending work.
-- Revised the given review topics.
-
-### What I will do
-
-- Continue practicing problems based on OOP.
-- Complete and submit the diagrams in GCR.
-
-### Issues Faced
-
-- None
-
----
-
-## Date: 3 Oct 2026
-
-### What I did
-
-- Completed the problems on inheritance.
-
-### What I will do
-
-- Complete problems on encapsulation, abstraction, and interfaces.
-- Create the required class diagrams.
-
-### Issues Faced
-
-- None
-
----
-
-## Date: 2 Oct 2026
-
-### What I did
-
-- Studied inheritance, aggregation, composition, and association.
-- Practiced questions based on these concepts.
-
-### What I will do
-
-- Complete the inheritance problems.
-- Push the Day 4 tasks.
-
-### Issues Faced
-
-- None
-
----
-
-### Date: 1 Oct 2026
-
-**What I did:**
-
--Completed Day 3 OOPs tasks.
--Started Day 4 OOPs tasks.
--Completed several Day 4 programs based on Static, -this, final, and instanceof.
-
-**What I will do:**
-
--Complete the remaining Day 4 tasks.
-
-**Issues Faced:**
-
-None.
-
----
-
-### Date: 30 September 2026
-
-**What I Did Today:**
-
-- Completed Instance and Class Variables.
-- Completed Day 2 problems.
-
-**What I Will Do:**
-
-- Work on Day 3 tasks.
-
----
-
-### Date: 29 September 2026
-
-**What I Did Today:**
-
-- Completed Java Classes and Objects Level 1 and Level 2 problems.
-
-**What I Will Do:**
-
-- Work on today's tasks.
-
----
-
-### Date: 28 September 2026
-
-**What I Did Today:**
-
-- Completed the extra problems on Java Strings given today.
-- Practiced and revised different String concepts and problem-solving approaches.
-
-**What I Will Do:**
-
-- Start learning Week 2 concepts.
-- Start solving the problems related to Week 2 concepts.
-- Revise the given topics for Review 1
-
-**Issues Faced:**
-
-- No major issues faced.
-
----
-
-### 26 Sep 2026
-
-**What I did:**
-
-- Completed Level 2 problems on Java Strings.
-- Revised the concepts of Error Handling.
-
-**What I will do:**
-
-- Complete the remaining Level 3 problems on Java Strings.
-- Practice more problems to strengthen the concepts.
-
-**Issues Faced:**
-
-- None
-
----
-
-### 25 Sep 2026
-
-**What I did:**
-
-- Learned and practiced Java Strings Part 1.
-- Solved Level 3 problems on Java Methods.
-
-**What I will do:**
-
-- Solve Level 2 and Level 3 problems on Java Strings.
-- Strengthen the concepts through practice.
-
-**Issues Faced:**
-
-- None
-
----
-
-### 24 Sep 2026
-
-**What I did:**
-
-- Solved Level 2 problems on Java Methods.
-- Started working on Level 3 problems.
-
-**What I will do:**
-
-- Complete the Level 3 questions on Java Methods.
-- Revise the concepts covered so far.
-
-**Issues Faced:**
-
-- None
-
----
-
-### 23 Sep 2026
-
-**What I did:**
-
-- Completed Level 1 problems on Java Methods.
-
-- Completed some pending assigned tasks.
-
-- Practiced methods, arrays, and recursion concepts.
-
-**What I will do:**
-
-- Work on Level 2 problems of Java Methods.
-
-- Work on Level 3 problems of Java Methods.
-
-**Issues Faced:**
-
-- None.
-
----
-
-### 22 Sep 2026
-
-**What I did:**
-
-- Solved Level 1 problems on Java Arrays.
-- Completed Level 2 problems on Java Programming Elements.
-- Completed the remaining assigned tasks.
-
-**What I will do:**
-
-- Work on Level 2 problems of Java Arrays.
-- Practice more problems to strengthen the concepts.
-
-**Issues Faced:**
-
-- None
-
----
-
-### Day 05 - 21 Sep 2026
-
-**What I did:**
-
-- Worked on the assigned Level 1 problems covering Java Programming Elements and Control Flow.
-- Practiced implementing different control flow concepts through programming problems.
-
-**What I will do:**
-
-- Complete Level 2 and Level 3 problems on Control Flow.
-- Push the completed assignments to GitHub.
-
-**Issues Faced:**
-
-- None
-
----
-
-### Day 04 - 19 Sep 2026
-
-**What I did:**
-
-- Went through the detailed implementation of logical operators and conditional logic.
-- Revised the basic elements of Java.
-- Practiced multiple problems to strengthen logical thinking and conditional statements.
-
-**What I will do:**
-
-- Strengthen these concepts by solving multiple problems on different practice platforms.
-
-**Issues Faced:**
-
-- None
-
----
-
-### Day 03 - 18 Sep 2026
-
-**What I did:**
-
-- Submitted the practice document through Google Classroom (GCR).
-- Continued working on and organizing the Git repository for the assignments.
-- Practiced managing the project files and changes using Git.
-
-**What I will do:**
-
-- Continue working on the Java assignments and maintain the Git repository properly.
-
-**Issues Faced:**
-
-- None
-
----
-
-### Day 02 - 17 Sep 2026
-
-**What I did:**
-
-- Continued practicing Git commands and strengthened my understanding of adding, committing, and pushing changes.
-- Started learning the basics of Java and went through the fundamental concepts.
-
-**What I will do:**
-
-- Continue working on the assigned Core Java tasks.
-- Practice the Java fundamentals through hands-on problems.
-
-**Issues Faced:**
-
-- None
-
----
-
-### Day 01 - 16 Sep 2026
-
-**What I did:**
-
-- Went through the basic Git commands used to add, commit, and push changes.
-- Created a new repository to practice and implement these Git operations.
-
-**What I will do:**
-
-- Revise the concepts learned today.
-- Practice the Git workflow in more depth by implementing it through hands-on tasks.
-
-**Issues Faced:**
-
-- None
+| Date | What I Have Done | Issue Faced |
+|:---:|---|---|
+| 16-09-2026 | Understood the fundamentals of Git and practiced GitFlow along with essential Git commands. | None |
+| 17-09-2026 | Explored Git branching and practiced switching, creating, and managing branches. | None |
+| 18-09-2026 | Initialized the BridgeLabz_Java repository and configured its branching structure. | Faced a few issues while setting up the repository and organizing branches. |
+| 19-09-2026 | Studied logical operators and conditional statements and practiced implementing them through problems. | None |
+| 21-09-2026 | Practiced control flow concepts and completed assigned problems involving different conditional structures. | Needed more clarity in choosing suitable conditions for certain scenarios. |
+| 22-09-2026 | Finished the remaining Java Control Flow problems (Level 2 and Level 3). Also explored 1D and 2D arrays and solved Level 1 and Level 2 problems. | Found some difficulties in understanding and implementing pattern-based problems. |
+| 23-09-2026 | Learned the fundamentals of Java Methods and completed Level 1 and Level 2 exercises. | None |
+| 24-09-2026 | Practiced and completed Level 3 problems related to Java Methods. | None |
+| 25-09-2026 | Explored Java String concepts and worked on Level 1 and Level 2 practice problems. | None |
+| 26-09-2026 | Continued practicing Java Strings and completed the Level 3 problems. | Had difficulty handling complex string manipulation scenarios. |
+| 28-09-2026 | Solved additional String problems and revised important concepts and different approaches to string manipulation. | Needed additional practice with advanced string methods and edge cases. |
+| 29-09-2026 | Completed Java Class and Object Level 1 problems and revised previously learned String concepts. | None |
+| 30-09-2026 | Practiced OOP fundamentals, including classes, objects, constructors, instance and class variables, and access modifiers. | Faced some confusion while understanding constructor overloading and static variables. |
+| 01-10-2026 | Worked on the `this`, `static`, and `final` keywords, the `instanceof` operator, and object modelling concepts. | None |
+| 02-10-2026 | Studied inheritance and strengthened understanding of static concepts, object modelling, and relationships. | None |
+| 03-10-2026 | Completed inheritance exercises and explored polymorphism, abstraction, and encapsulation. | None |
+| 05-10-2026 | Revised major OOP concepts and practiced applying them to different programming problems. | Found it challenging to combine multiple OOP principles in scenario-based questions. |
+| 06-10-2026 | Began learning Data Structures and practiced introductory Linked List problems. | None |
+| 07-10-2026 | Continued working with Linked Lists and explored the fundamentals of Stack, Queue, and HashMap. | None |
+| 08-10-2026 | Completed Linked List exercises and practiced problems involving Stacks and Queues. | Needed more practice identifying the appropriate data structure for different situations. |
+| 09-10-2026 | Practiced Linear Search, Binary Search, StringBuilder, and StringBuffer concepts. | Faced some difficulty understanding file handling operations. |
+| 10-10-2026 | Completed pending assignments and began studying Time and Space Complexity. | None |
+| 12-10-2026 | Revised Linear Data Structures and started exploring the Java Collection Framework. | None |
+| 13-10-2026 | Practiced Time Complexity problems and continued studying the Collection Framework. | Found the internal working of collections, particularly load factor, difficult to understand initially. |
+| 14-10-2026 | Solved Java Collections problems and started exploring Java 8 features. | None |
+| 15-10-2026 | Completed the topics related to Java Collections and Generics. | None |
+| 17-10-2026 | Practiced programming problems based on Java Streams. | Had difficulty understanding stream operations and their execution flow. |
+| 17-10-2026 | Continued learning Java 8 features and solved related practice questions. | Needed more clarity on lambda expressions and functional interfaces. |
+| 19-10-2026 | Worked on Exception Handling and Regular Expressions and solved related exercises. | None |
+| 21-10-2026 | Started learning Java File I/O and explored basic file handling concepts. | Faced challenges understanding the different file handling classes and operations. |
+| 22-10-2026 | Studied I/O Streams and Annotations and explored their applications in Java. | None |
+| 23-10-2026 | Learned about Design Patterns and explored some important software design principles. | Found it difficult to decide which design pattern would best suit a given scenario. |
+| 24-10-2026 | Started studying Multithreading and explored the fundamentals of concurrent execution. | Needed more understanding of synchronization and thread coordination. |
+| 26-10-2026 | Set up SQL, practiced basic database queries, and revised important concepts for the review. | None |
+| 27-10-2026 | Practiced SQL commands and database operations. Also worked on the GCR problem statement and prepared for the review. | Faced difficulties writing queries with multiple conditions and operations. |
+| 28-10-2026 | Began working with JDBC and explored its connection with SQL databases. | None |
+| 29-10-2026 | Continued practicing JDBC concepts and database connectivity operations. | None |
+| 30-10-2026 | Strengthened understanding of JDBC by exploring its important concepts and practical usage. | None |
+| 31-10-2026 | Started learning the Spring Framework and explored its basic architecture. | Found it challenging to understand the Spring architecture and its core components. |
+| 02-11-2026 | Studied Dependency Injection and Inversion of Control and practiced building CRUD applications. | None |
+| 03-11-2026 | Revised Spring Boot concepts and practiced JDBC integration. | Needed additional practice connecting database operations with Spring Boot applications. |
+| 04-11-2026 | Continued revising Spring Boot and JDBC concepts, focusing on annotations and their usage. | Had some difficulty recalling annotations and understanding where to apply them. |
+| 05-11-2026 | Continued revising important Spring Boot and JDBC topics. | None |
+| 06-11-2026 | Revised Spring, Spring Boot, DBMS, and JDBC concepts in preparation for the review. | None |
+| 11-11-2026 | Learned about DTOs, Exception Handling, Logging, and Filter Chain in Spring. | Found it challenging to understand the request flow through filters and exception handling. |
+| 12-11-2026 | Explored Spring AOP and Spring JPA and understood their basic applications. | None |
+| 13-11-2026 | Completed the Advanced Spring Boot review and continued working on project development. | Needed more practice combining multiple Spring Boot concepts in a single application. |
+| 14-11-2026 | Worked on the Hospital Management System and other project-related tasks. | Faced a few challenges while integrating different modules and managing dependencies. |
+| 16-11-2026 | Continued project development and started exploring Frontend Development concepts. | None |
+| 17-11-2026 | Studied HTML and CSS fundamentals and practiced creating basic web page layouts. | None |
+| 18-11-2026 | Continued learning HTML and CSS, focusing on page structure and styling. | Needed more practice with CSS positioning and layout properties. |
+| 19-11-2026 | Practiced HTML and CSS concepts and explored additional styling techniques. | None |
+| 20-11-2026 | Learned HTML, CSS, and JavaScript fundamentals and practiced their basic applications. | None |
+| 21-11-2026 | Continued practicing HTML, CSS, and JavaScript concepts. | Had some confusion regarding JavaScript functions, events, and asynchronous operations. |
+| 23-11-2026 | Started learning React and explored Props, Hooks, State, Virtual DOM, and Components. | None |
+| 24-11-2026 | Continued studying React concepts and practiced implementing components using Props, Hooks, and State. | Needed more hands-on practice with state management and component communication. |
+| 25-11-2026 | Learned Conditional Rendering, Bootstrap, and Higher Order Components in React. | Found it challenging to understand Bootstrap integration and its usage in React applications. |
+| 26-11-2026 | Explored React Table, React Grid, and jQuery Grid and understood their basic functionality. | None |
+| 27-11-2026 | Revised React concepts and worked on the Fundoo Frontend project. | Faced some difficulties managing component interactions and application state. |
+| 28-11-2026 | Started learning Python and completed the Fundoo Frontend project. | Initially needed time to adapt to Python syntax and its differences from Java and JavaScript. |
+| 30-11-2026 | Practiced Python concepts related to Lists, Tuples, and Dictionaries and solved assigned problems. | Found some challenging problems difficult to approach and implement. |
+| 01-12-2026 | Continued practicing Python Lists, Tuples, and Dictionaries and completed problems from Topics 2 and 3. | None |
+| 02-12-2026 | Studied Python Functions and Methods and completed the assigned problems from Topics 4 and 5. | None |
