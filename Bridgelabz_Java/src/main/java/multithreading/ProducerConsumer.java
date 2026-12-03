@@ -4,10 +4,14 @@ import java.util.concurrent.ArrayBlockingQueue;
 import java.util.concurrent.BlockingQueue;
 
 // Author: Dheeraj Buchha
+/*
+ * Uses a bounded blocking queue to pass values between two threads.
+ */
 public class ProducerConsumer {
     private static final int STOP = -1;
 
     public static void main(String[] args) throws InterruptedException {
+        // Queue operations block safely when the buffer is full or empty.
         BlockingQueue<Integer> queue = new ArrayBlockingQueue<>(2);
         Thread producer = new Thread(() -> {
             try {

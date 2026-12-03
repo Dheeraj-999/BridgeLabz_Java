@@ -1,6 +1,9 @@
 package main.java.annotations;
 
 // Author: Dheeraj Buchha
+/*
+ * Shows how built-in annotations describe overrides and deprecated APIs.
+ */
 public class BuiltInAnnotationsDemo {
     private static class Parent {
         String label() {
@@ -9,12 +12,14 @@ public class BuiltInAnnotationsDemo {
     }
 
     private static class Child extends Parent {
+        // The compiler checks that this method overrides its parent.
         @Override
         String label() {
             return "child";
         }
     }
 
+    // Deprecation signals that callers should prefer a newer API.
     @Deprecated
     private static void legacyMessage() {
         System.out.println("This method is retained for compatibility.");

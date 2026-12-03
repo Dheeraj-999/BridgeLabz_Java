@@ -1,10 +1,14 @@
 package main.java.multithreading;
 
 // Author: Dheeraj Buchha
+/*
+ * Shares a counter between two workers while protecting each update.
+ */
 public class SimpleThreadedCounter {
     private static final class Counter {
         private int value;
 
+        // Synchronization prevents concurrent increments from being lost.
         synchronized void increment() {
             value++;
         }

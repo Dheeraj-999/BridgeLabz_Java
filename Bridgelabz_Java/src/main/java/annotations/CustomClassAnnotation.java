@@ -6,6 +6,9 @@ import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 
 // Author: Dheeraj Buchha
+/*
+ * Attaches descriptive metadata to a class using a custom annotation.
+ */
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.TYPE)
 @interface ComponentInfo {
@@ -20,6 +23,7 @@ class ReportService {
 
 public class CustomClassAnnotation {
     public static void main(String[] args) {
+        // Class metadata can be inspected while the program is running.
         ComponentInfo info = ReportService.class.getAnnotation(ComponentInfo.class);
         System.out.println(info.name() + " version " + info.version());
     }

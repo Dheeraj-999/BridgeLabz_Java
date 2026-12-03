@@ -7,6 +7,9 @@ import java.lang.annotation.Target;
 import java.lang.reflect.Method;
 
 // Author: Dheeraj Buchha
+/*
+ * Implements a small reflection-based runner for methods marked as tests.
+ */
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.METHOD)
 @interface TestCase {
@@ -30,6 +33,7 @@ public class TestAnnotations {
         CalculatorChecks checks = new CalculatorChecks();
         int passed = 0;
         for (Method method : CalculatorChecks.class.getDeclaredMethods()) {
+            // Only methods carrying the test marker are executed.
             if (method.isAnnotationPresent(TestCase.class)) {
                 method.invoke(checks);
                 passed++;

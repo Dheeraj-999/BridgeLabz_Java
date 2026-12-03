@@ -3,6 +3,9 @@ package main.java.multithreading;
 import java.util.concurrent.CountDownLatch;
 
 // Author: Dheeraj Buchha
+/*
+ * Coordinates worker readiness and releases all workers from one gate.
+ */
 public class CountDownLatchDemo {
     public static void main(String[] args) throws InterruptedException {
         int workerCount = 3;
@@ -24,6 +27,7 @@ public class CountDownLatchDemo {
             workers[i].start();
         }
 
+        // Do not release the workers until every one is ready.
         ready.await();
         System.out.println("All workers are ready");
         start.countDown();

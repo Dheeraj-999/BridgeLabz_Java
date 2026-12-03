@@ -6,6 +6,10 @@ import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 
 // Author: Dheeraj Buchha
+/*
+ * Defines a runtime annotation and reads its values from a class.
+ */
+// Runtime retention makes the annotation available to reflection.
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.TYPE)
 @interface Revision {
@@ -20,6 +24,7 @@ public class CreateAnnotations {
     }
 
     public static void main(String[] args) {
+        // Reflection retrieves the annotation instance and its elements.
         Revision revision = Sample.class.getAnnotation(Revision.class);
         System.out.println("Revision " + revision.value() + ": " + revision.note());
     }

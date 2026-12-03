@@ -1,6 +1,9 @@
 package main.java.multithreading;
 
 // Author: Dheeraj Buchha
+/*
+ * Uses volatile visibility so the worker observes the stop request.
+ */
 public class VolatileDemo {
     private static volatile boolean running = true;
 
@@ -16,6 +19,7 @@ public class VolatileDemo {
 
         worker.start();
         Thread.sleep(20);
+        // Volatile makes this update visible to the worker thread.
         running = false;
         worker.join();
     }

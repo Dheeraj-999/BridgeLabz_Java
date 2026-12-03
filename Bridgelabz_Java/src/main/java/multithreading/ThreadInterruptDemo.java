@@ -1,6 +1,9 @@
 package main.java.multithreading;
 
 // Author: Dheeraj Buchha
+/*
+ * Requests that a sleeping worker stop by interrupting its thread.
+ */
 public class ThreadInterruptDemo {
     public static void main(String[] args) throws InterruptedException {
         Thread worker = new Thread(() -> {
@@ -17,6 +20,7 @@ public class ThreadInterruptDemo {
 
         worker.start();
         Thread.sleep(250);
+        // Interrupt wakes the worker if it is currently sleeping.
         worker.interrupt();
         worker.join();
     }

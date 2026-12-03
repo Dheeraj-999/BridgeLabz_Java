@@ -4,6 +4,9 @@ import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.locks.ReentrantLock;
 
 // Author: Dheeraj Buchha
+/*
+ * Acquires shared resources in a consistent order to prevent deadlock.
+ */
 public class DeadlockDemo {
     private static final AtomicInteger NEXT_ID = new AtomicInteger();
 
@@ -13,6 +16,7 @@ public class DeadlockDemo {
     }
 
     private static void useBoth(Resource first, Resource second) {
+        // A global resource order prevents opposing lock acquisition cycles.
         Resource earlier = first.id < second.id ? first : second;
         Resource later = first.id < second.id ? second : first;
         earlier.lock.lock();

@@ -7,6 +7,9 @@ import java.lang.annotation.Target;
 import java.lang.reflect.Method;
 
 // Author: Dheeraj Buchha
+/*
+ * Demonstrates method metadata and invocation through reflection.
+ */
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.METHOD)
 @interface Example {
@@ -23,6 +26,7 @@ class GreetingService {
 public class CustomMethodAnnotation {
     public static void main(String[] args) throws ReflectiveOperationException {
         Method method = GreetingService.class.getMethod("greet", String.class);
+        // Read the custom annotation before invoking the annotated method.
         Example example = method.getAnnotation(Example.class);
         System.out.println(example.value());
         System.out.println(method.invoke(new GreetingService(), "Dheeraj"));

@@ -3,6 +3,9 @@ package main.java.multithreading;
 import java.util.concurrent.atomic.AtomicInteger;
 
 // Author: Dheeraj Buchha
+/*
+ * Multiple threads update one counter using an atomic operation.
+ */
 public class AtomicCounterDemo {
     public static void main(String[] args) throws InterruptedException {
         AtomicInteger counter = new AtomicInteger();
@@ -10,6 +13,7 @@ public class AtomicCounterDemo {
         for (int i = 0; i < workers.length; i++) {
             workers[i] = new Thread(() -> {
                 for (int count = 0; count < 1_000; count++) {
+                    // Atomic increment keeps concurrent updates safe.
                     counter.incrementAndGet();
                 }
             }, "counter-" + i);
