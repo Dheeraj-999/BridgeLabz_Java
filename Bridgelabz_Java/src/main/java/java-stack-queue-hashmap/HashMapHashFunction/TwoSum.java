@@ -3,7 +3,7 @@
 Two Sum Problem
 Problem: Given an array and a target sum, find two indices such that their values add up to the target.
 Hint: Use a hash map to store the index of each element as you iterate. Check if target - current_element exists in the map.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 8/10/2026
 */
 

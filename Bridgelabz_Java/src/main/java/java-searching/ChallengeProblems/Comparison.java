@@ -15,7 +15,7 @@ Read a large text file (100MB) using FileReader and InputStreamReader.
 Count the number of words by splitting the text on whitespace characters.
 Print the word count and compare the time taken for reading the file.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 09/10/2026
 
 

@@ -10,7 +10,7 @@ Hint:
 Use a singly linked list where each node contains student information and a pointer to the next node.
 The head of the list will represent the first student, and the last nodeâ€™s next pointer will be null.
 Update the next pointers when inserting or deleting nodes.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 6/10/2026
 */
 package main.java.java-linked-list;

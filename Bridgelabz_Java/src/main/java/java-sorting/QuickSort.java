@@ -7,7 +7,7 @@ Hint:
 Pick a pivot element (first, last, or random).
 Partition the array such that elements smaller than the pivot are on the left and larger ones are on the right.
 Recursively apply Quick Sort on left and right partitions.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date: 08/10/2026
 
 */

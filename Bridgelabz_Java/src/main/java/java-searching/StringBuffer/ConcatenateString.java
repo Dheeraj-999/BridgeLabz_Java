@@ -9,7 +9,7 @@ Iterate through each string in the array and append it to the StringBuffer.
 Return the concatenated string after the loop finishes.
 Using StringBuffer ensures efficient string concatenation due to its mutable nature.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 09/10/2026
 
 

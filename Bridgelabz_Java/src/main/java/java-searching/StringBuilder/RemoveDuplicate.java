@@ -9,7 +9,7 @@ Iterate over each character in the string:
 If the character is not in the HashSet, append it to the StringBuilder and add it to the HashSet.
 Return the StringBuilder as a string without duplicates.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 09/10/2026
 
 

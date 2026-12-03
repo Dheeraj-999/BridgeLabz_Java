@@ -12,7 +12,7 @@ Use a circular linked list where the last nodeâ€™s next pointer points back
 Ensure that the list loops when traversed from the head node, so tasks can be revisited in a circular manner.
 When deleting or adding tasks, maintain the circular nature by updating the appropriate next pointers.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 6/10/2026
 
 */

@@ -11,7 +11,7 @@ Hint:
 Use a singly linked list where each node represents an item in the inventory.
 Implement sorting using an appropriate algorithm (e.g., merge sort) on the linked list.
 For total value calculation, traverse through the list and sum up Quantity * Price for each item.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 6/10/2026
 */
 

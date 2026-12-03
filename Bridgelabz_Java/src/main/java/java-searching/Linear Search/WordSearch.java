@@ -7,7 +7,7 @@ Iterate through the list of sentences.
 For each sentence, check if it contains the specific word.
 If the word is found, return the current sentence.
 If no sentence contains the word, return "Not Found".
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 9/10/2026
 */
 public class WordSearch {

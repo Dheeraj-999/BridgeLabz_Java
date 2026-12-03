@@ -11,7 +11,7 @@ Hint:
 Use a circular linked list to represent the ticket reservations, with the last nodeâ€™s next pointer pointing to the first node.
 When removing a ticket, update the circular pointers accordingly.
 For displaying all tickets, traverse the list starting from the first node, looping back after reaching the last node.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 6/10/2026
 */
 package main.java.java-linked-list;

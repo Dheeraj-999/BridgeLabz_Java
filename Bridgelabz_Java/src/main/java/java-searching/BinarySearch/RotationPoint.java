@@ -10,7 +10,7 @@ If arr[mid] > arr[right], then the smallest element is in the right half, so upd
 If arr[mid] < arr[right], the smallest element is in the left half, so update right = mid.
 Continue until left equals right, and then return arr[left] (the rotation point).
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 9/10/2026
 
 

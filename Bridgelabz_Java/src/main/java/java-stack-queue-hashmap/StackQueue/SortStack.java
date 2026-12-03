@@ -2,7 +2,7 @@
 Sort a Stack Using Recursion
 Problem: Given a stack, sort its elements in ascending order using recursion.
 Hint: Pop elements recursively, sort the remaining stack, and insert the popped element back at the correct position.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 07/10/2026
 */
 

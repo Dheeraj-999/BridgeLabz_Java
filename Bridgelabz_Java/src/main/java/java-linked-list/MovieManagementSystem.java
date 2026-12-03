@@ -12,7 +12,7 @@ Use a doubly linked list where each node has two pointers: one pointing to the n
 Maintain pointers to both the head and tail for easier insertion and deletion at both ends.
 For reverse display, start from the tail and traverse backward using the prev pointers.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 6/10/2026
 
 

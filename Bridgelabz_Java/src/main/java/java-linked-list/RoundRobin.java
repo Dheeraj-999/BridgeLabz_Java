@@ -11,7 +11,7 @@ Hint:
 Use a circular linked list to represent a queue of processes.
 Each process executes for a fixed time quantum, and then control moves to the next process in the circular list.
 Maintain the current node as the process being executed, and after each round, update the list to simulate execution.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 6/10/2026
 */
 

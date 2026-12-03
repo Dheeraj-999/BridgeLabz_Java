@@ -2,7 +2,7 @@
 Longest Consecutive Sequence
 Problem: Given an unsorted array, find the length of the longest consecutive elements sequence.
 Hint: Use a hash map to store elements and check for consecutive elements efficiently.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 8/10/2026
 */
 

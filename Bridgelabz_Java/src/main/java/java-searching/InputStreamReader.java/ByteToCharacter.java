@@ -10,7 +10,7 @@ Use a BufferedReader to read characters efficiently from the InputStreamReader.
 Read the file line by line and print the characters to the console.
 Handle any encoding exceptions as needed.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 09/10/2026
 
 

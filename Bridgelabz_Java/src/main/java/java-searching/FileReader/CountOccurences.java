@@ -9,7 +9,7 @@ Initialize a counter variable to keep track of word occurrences.
 For each line in the file, split it into words and check if the target word exists.
 Increment the counter each time the word is found.
 Print the final count.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 09/10/2026
 
 */

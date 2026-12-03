@@ -11,7 +11,7 @@ Read user input using readLine() and write the input to the file.
 Repeat the process until the user enters "exit" to stop inputting.
 Close the file after the input is finished.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 09/10/2026
 
 

@@ -10,7 +10,7 @@ Use binary search to find the last occurrence:
 Similar to finding the first occurrence, but once the target is found, continue searching on the right side (left = mid + 1) to find the last occurrence.
 Return the indices of the first and last occurrence. If not found, return -1.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 9/10/2026
 
 

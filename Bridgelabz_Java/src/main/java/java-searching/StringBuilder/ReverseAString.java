@@ -9,7 +9,7 @@ Append the string to the StringBuilder.
 Use the reverse() method of StringBuilder to reverse the string.
 Convert the StringBuilder back to a string and return it.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 09/10/2026
 
 */

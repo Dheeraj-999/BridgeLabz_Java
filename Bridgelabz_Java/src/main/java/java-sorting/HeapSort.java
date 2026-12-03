@@ -7,7 +7,7 @@ Hint:
 Build a Max Heap from the array.
 Extract the largest element (root) and place it at the end.
 Reheapify the remaining elements and repeat until sorted.
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 08/10/2026
 
 */

@@ -7,7 +7,7 @@ Hint:
 Divide the array into two halves recursively.
 Sort both halves individually.
 Merge the sorted halves by comparing elements.
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 08/10/2026
 
 */

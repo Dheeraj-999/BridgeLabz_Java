@@ -9,7 +9,7 @@ Perform string concatenation in both objects, appending 1 million strings (e.g.,
 Measure the time taken to complete the concatenation using System.nanoTime() for both StringBuffer and StringBuilder.
 Output the time taken by both classes for comparison.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 09/10/2026
 
 

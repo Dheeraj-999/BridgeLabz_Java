@@ -11,7 +11,7 @@ Binary Search for the target index:
 After sorting the array, perform binary search to find the index of the given target number.
 Return the index if found, otherwise return -1.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 9/10/2026
 
 */

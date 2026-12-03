@@ -15,7 +15,7 @@ Dataset Size (N)         Linear Search (O(N))        Binary Search (O(log N))
 Expected Result:
 Binary Search performs much better for large datasets, provided data is sorted.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 13/10/2026
 
 */

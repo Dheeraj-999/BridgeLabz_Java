@@ -2,7 +2,7 @@
 Stock Span Problem
 Problem: For each day in a stock price array, calculate the span (number of consecutive days the price was less than or equal to the current day's price).
 Hint: Use a stack to keep track of indices of prices in descending order.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 07/10/2026
 */
 public class StockSpan {

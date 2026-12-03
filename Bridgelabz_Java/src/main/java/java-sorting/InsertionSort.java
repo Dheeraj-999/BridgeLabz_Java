@@ -7,7 +7,7 @@ Hint:
 Divide the array into sorted and unsorted parts.
 Pick an element from the unsorted part and insert it into its correct position in the sorted part.
 Repeat for all elements.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 8/10/2026
 
 

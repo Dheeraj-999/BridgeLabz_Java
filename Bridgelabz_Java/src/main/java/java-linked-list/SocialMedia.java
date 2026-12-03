@@ -13,7 +13,7 @@ Use a singly linked list where each node contains a list of friends (which can b
 For mutual friends, traverse both lists and compare the Friend IDs.
 The List of Friend IDs for each user can be implemented as a nested linked list or array.
 
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 6/10/2026
 
 */

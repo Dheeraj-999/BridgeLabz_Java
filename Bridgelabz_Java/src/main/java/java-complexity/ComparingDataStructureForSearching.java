@@ -6,7 +6,7 @@ Approach:
 Array: Linear search (O(N)).
 HashSet: Uses hashing (O(1) on average).
 TreeSet: Balanced BST (O(log N)).
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 13/10/2026
 
 */

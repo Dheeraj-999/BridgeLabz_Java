@@ -15,7 +15,7 @@ If it matches, return true.
 If the target is smaller, search the left half by updating right = mid - 1.
 If the target is larger, search the right half by updating left = mid + 1.
 If the element is not found, return false.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 9/10/2026
 
 */

@@ -7,7 +7,7 @@ Hint:
 Find the minimum element in the array.
 Swap it with the first unsorted element.
 Repeat the process for the remaining elements.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date: 08/10/2026
 
 */

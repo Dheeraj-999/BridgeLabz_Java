@@ -7,7 +7,7 @@ Iterate through the array from the start.
 Check if the current element is negative.
 If a negative number is found, return its index.
 If the loop completes without finding a negative number, return -1.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 9/10/2026
 */
 

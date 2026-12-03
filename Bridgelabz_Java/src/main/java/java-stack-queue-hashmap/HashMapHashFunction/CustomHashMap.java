@@ -2,7 +2,7 @@
 Implement a Custom Hash Map
 Problem: Design and implement a basic hash map class with operations for insertion, deletion, and retrieval.
 Hint: Use an array of linked lists to handle collisions using separate chaining.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 8/10/2026
 */
 

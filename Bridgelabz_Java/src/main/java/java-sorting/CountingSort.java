@@ -7,7 +7,7 @@ Hint:
 Create a count array to store the frequency of each age.
 Compute cumulative frequencies to determine positions.
 Place elements in their correct positions in the output array.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date: 08/10/2026
 
 */

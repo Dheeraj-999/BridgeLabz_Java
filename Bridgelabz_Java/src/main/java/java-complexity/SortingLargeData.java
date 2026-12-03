@@ -8,7 +8,7 @@ Bubble Sort: Repeated swapping (inefficient for large data).
 Merge Sort: Divide & Conquer approach (stable).
 Quick Sort: Partition-based approach (fast but unstable).
 
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 13/10/2026
 */
 

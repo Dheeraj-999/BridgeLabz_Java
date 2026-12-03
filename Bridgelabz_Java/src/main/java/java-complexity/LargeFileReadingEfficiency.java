@@ -9,7 +9,7 @@ Approach:
 FileReader: Reads characters from a file.
 InputStreamReader: Converts bytes into characters using a character encoding.
 
-Name: Utakarsh Jain
+Name: Dheeraj Buchha
 Date: 13/10/2026
 */
 

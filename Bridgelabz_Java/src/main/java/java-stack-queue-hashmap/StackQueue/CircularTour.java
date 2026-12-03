@@ -2,7 +2,7 @@
 Circular Tour Problem
 Problem: Given a set of petrol pumps with petrol and distance to the next pump, determine the starting point for completing a circular tour.
 Hint: Use a queue to simulate the tour, keeping track of surplus petrol at each pump.
-Name : Utakarsh Jain
+Name : Dheeraj Buchha
 Date : 07/10/2026
 */
 
