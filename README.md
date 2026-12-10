@@ -67,3 +67,9 @@ Bridgelabz
 | 30-11-2026 | Practiced Python concepts related to Lists, Tuples, and Dictionaries and solved assigned problems. | Found some challenging problems difficult to approach and implement. |
 | 01-12-2026 | Continued practicing Python Lists, Tuples, and Dictionaries and completed problems from Topics 2 and 3. | None |
 | 02-12-2026 | Studied Python Functions and Methods and completed the assigned problems from Topics 4 and 5. | None |
+| 03-12-2026 | Completed the questions based on Topic 3 and moved on to further topics. | None |
+| 04-12-2026 | Learned and practiced problems on OOP in Python and completed the questions based on Topics 6 and 7. | Found hard level problems difficult to solve. |
+| 05-12-2026 | Practiced a few more questions on Python inheritance and started learning polymorphism. | Fortunately no issues, even with hard level problems. |
+| 07-12-2026 | Completed the pending Python tasks and studied the basic flow of FastAPI. | None |
+| 08-12-2026 | Received the review on Python and revised the first worksheet. | None |
+| 09-12-2026 | Started the workbook projects on FastAPI and the Requests library. | None |
